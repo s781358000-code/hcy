@@ -347,7 +347,7 @@ function fir(){
     var v=(i+1)/9,b=650*v+5;
     path(cone,[0,b-192*v-22,216*v,b,0,b+34*v,-216*v,b],vgrad(cone,b-135*v,b,[[0,'#183c39'],[1,'#031921']]))
   }
-  ember=layer(72,72,1);stamp(ember,warm,36,36,72,1);stamp(ember,fire,36,36,29,1);dot(ember,36,36,3.4,'#fff9ce')
+  ember=layer(72,72,1);stamp(ember,warm,36,36,72,1);stamp(ember,fire,36,36,29,1);dot(ember,36,36,3.4,'#fff9ce');ember=ember.canvas
 }
 // A shallow camera tilt reveals the circular arrangement of the lower boughs.
 function projectY(y,z){return y+z*(.078+(y-343)*.00013)}
